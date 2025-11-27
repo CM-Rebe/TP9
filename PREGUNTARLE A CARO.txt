@@ -1,0 +1,3 @@
+PREGUNTARLE A CARO:
+EJERCICIO 3: como hacer q se ordenen ascendentemente
+EJERCICIO 5: como hacer para q no se repita el texo 
